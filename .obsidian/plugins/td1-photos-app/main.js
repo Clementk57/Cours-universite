@@ -1,7 +1,8 @@
 const { Plugin, TFile, Notice } = require('obsidian')
 const { shell } = require('electron')
 
-const PHOTO_FOLDER = '01-Semestre-1/05-Optimisation-non-lineaire/assets/TD1/sources/'
+const COURSE_ASSETS = '01-Semestre-1/05-Optimisation-non-lineaire/assets/'
+const PHOTO_FOLDERS = ['TD1/sources/', 'SVM/sources/'].map((folder) => COURSE_ASSETS + folder)
 
 module.exports = class TD1PhotosApp extends Plugin {
   onload() {
@@ -22,7 +23,7 @@ module.exports = class TD1PhotosApp extends Plugin {
       const file = this.app.vault.getAbstractFileByPath(linkPath) ||
         this.app.metadataCache.getFirstLinkpathDest(linkPath, sourcePath)
 
-      if (!(file instanceof TFile) || !file.path.startsWith(PHOTO_FOLDER)) return
+      if (!(file instanceof TFile) || !PHOTO_FOLDERS.some((folder) => file.path.startsWith(folder))) return
 
       event.preventDefault()
       event.stopImmediatePropagation()

@@ -12,6 +12,11 @@
 >
 > Les trois premières parties reprennent le contenu de cette note pour permettre une lecture découpée. Cette version complète est conservée pour les liens existants.
 
+> [!example] Des contraintes aux SVM
+> [[New chapitrer chapitre des contrainte|Optimisation avec contraintes]] → [[Nouvelle note qui suit le cours sur les avec contraintes|Dualité et KKT]] → [[CH5-SVM-et-dualite-lagrangienne|Chapitre 5 — SVM]].
+>
+> [[10-Comprendre-les-SVM|Calculs détaillés et exercices corrigés sur les SVM]].
+
 > [!abstract] Chapitre 1 — Introduction et bases mathématiques
 > Cours retranscrit à partir des photos du tableau et des diapositives.
 

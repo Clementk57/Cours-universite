@@ -301,4 +301,6 @@ $$
 
 ---
 
+**Séance suivante** → [[CH5-SVM-et-dualite-lagrangienne|Chapitre 5 — Application de la dualité lagrangienne aux SVM]].
+
 **Pour réviser :** [[09-Comprendre-les-contraintes-et-KKT|Explications et exercices sur KKT]] · [[Archives photographiques - dualite et KKT|Toutes les photos de la séance]] · [[New chapitrer chapitre des contrainte|Séance précédente]].
