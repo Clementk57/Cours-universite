@@ -2,7 +2,7 @@ const { Plugin, TFile, Notice } = require('obsidian')
 const { shell } = require('electron')
 
 const COURSE_ASSETS = '01-Semestre-1/05-Optimisation-non-lineaire/assets/'
-const PHOTO_FOLDERS = ['TD1/sources/', 'SVM/sources/'].map((folder) => COURSE_ASSETS + folder)
+const PHOTO_FOLDERS = ['TD1/sources/', 'TD2/sources/', 'SVM/sources/'].map((folder) => COURSE_ASSETS + folder)
 
 module.exports = class TD1PhotosApp extends Plugin {
   onload() {
